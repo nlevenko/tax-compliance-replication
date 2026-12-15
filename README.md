@@ -2,7 +2,7 @@
 
 **Drivers of compliance intentions and actual tax behaviour: Consistent and inconsistent taxpayers**
 
-Natalia Levenkohttps://github.com/nlevenko/tax-compliance-replication/edit/main/README.md
+Natalia Levenko
 
 ## Data
 
