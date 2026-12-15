@@ -2,7 +2,7 @@
 
 **Drivers of compliance intentions and actual tax behaviour: Consistent and inconsistent taxpayers**
 
-Natalia Levenko
+Natalia Levenkohttps://github.com/nlevenko/tax-compliance-replication/edit/main/README.md
 
 ## Data
 
@@ -27,13 +27,13 @@ The original survey reports are available on the [EMTA website](https://www.emta
 
 The analysis uses R 4.4.2. Package versions are recorded in `renv.lock`.
 
-Download or clone the repository and open Replication.Rproj in RStudio. Run the following command in the R console:
+Download or clone the repository and open `Replication.Rproj` in RStudio.. Run the following command in the R console:
 
 ```r
 renv::restore()
 ```
 
-If prompted to activate the project, select option 1. If R restarts, run renv::restore() again. Confirm the installation of packages when prompted.
+If prompted to activate the project, select option 1. If R restarts, run `renv::restore()` again. Confirm the installation of packages when prompted.
 
 Once the installation is complete, restart R and run:
 
