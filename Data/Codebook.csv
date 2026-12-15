@@ -1,0 +1,50 @@
+﻿Variable,Paper ID,Construct,Description,Coding,Data type
+year,,Survey characteristics,Survey year,2018-2023,double
+channel,,Survey characteristics,Survey mode,0 = CAWI; 1 = CATI,double
+kaal,,Survey characteristics,Survey weight,Survey weight (unitless),double
+q10,A1,Attitudes,Important obligation,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q11,A2,Attitudes,Feeling bad if evading taxes,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q12,A3,Attitudes,Disapproval of shadow work,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q13,A4,Attitudes,Disapproval of shadow purchases,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q25,N1,Subjective norms,Normative expectations,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q26,N2,Subjective norms,Empirical expectations,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q27,N3,Subjective norms,Loss of respect,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q15,P1,PBC,Probability of audit,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q19,B1,Beliefs,Fairness of tax system,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q20,B2,Beliefs,Improved fairness of tax system,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q2,B3,Beliefs,Provision of public services,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q36,B4,Beliefs,Trust in government,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q37,B5,Beliefs,Satisfaction with public services,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q40,E1,EMTA,Unreliable – Reliable,1 = negative endpoint; 7 = positive endpoint,double
+q50,E2,EMTA,Inefficient – Efficient,1 = negative endpoint; 7 = positive endpoint,double
+q60,E3,EMTA,Rigid – Cooperative,1 = negative endpoint; 7 = positive endpoint,double
+q70,E4,EMTA,Control – Advice,1 = negative endpoint; 7 = positive endpoint,double
+q80,E5,EMTA,Unfair – Fair,1 = negative endpoint; 7 = positive endpoint,double
+q1,K1,Knowledge,Knowledge of tax system,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q3,K2,Knowledge,Knowledge of paying taxes,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+q18,K3,Knowledge,Comprehensibility of tax system,1 = Strongly disagree; 3 = Cannot estimate; 5 = Strongly agree,double
+anti,,Intentions,Amount of bonus respondent would declare,EUR (0-2000),double
+sirje,,Intentions,Original tax incentives vignette response,1 = Always; 5 = Never,double
+vello,,Intentions,Original excise tax vignette response,1 = Always; 5 = Never,double
+banti,I1,Intentions,Income tax,1 = declares EUR 2000; 0 = otherwise,double
+bsirje,I2,Intentions,Tax incentives,1 = sirje equals 5; 0 = otherwise,double
+bvello,I3,Intentions,Excise tax,1 = vello equals 5; 0 = otherwise,double
+bint,I4,Intentions,All three vignettes,1 = all three binary intentions equal 1; 0 = otherwise,double
+bint2,I5,Intentions,Tax incentives and excise tax,1 = bsirje and bvello equal 1; 0 = otherwise,double
+q32,C3,Compliance,Perceived share of compliant taxpayers (%),Percentage (0-100),double
+q34,,Compliance,Original self-reported tax compliance response,1-5; 5 = highest compliance category,double
+q35,,Compliance,Original timely tax compliance response,1-5; 5 = highest compliance category,double
+bq34,C1,Compliance,Self-reported compliance,1 = q34 equals 5; 0 = otherwise,integer
+bq3435,C2,Compliance,Compliance on time,1 = q34 and q35 equal 5; 0 = otherwise,integer
+type,,Taxpayer classification,Taxpayer type,"1 = Honest (banti=1, bq34=1); 2 = Potentially honest (1,0); 3 = Potential evader (0,1); 4 = Evader (0,0)",integer
+selfemp,S1,Actual control,Self-employed,0 = No; 1 = Yes,double
+emp,,Socio-demographic characteristics,Employed,0 = No; 1 = Yes,double
+vanus,,Socio-demographic characteristics,Age in years,Years,double
+young,,Socio-demographic characteristics,Age 15-24,0 = No; 1 = Yes,double
+middle,,Socio-demographic characteristics,Age 25-49,0 = No; 1 = Yes,double
+adult,,Socio-demographic characteristics,Age 50-74,0 = No; 1 = Yes,double
+sugu,,Socio-demographic characteristics,Woman,0 = No; 1 = Yes,double
+rahvus,,Socio-demographic characteristics,Estonian nationality,0 = No; 1 = Yes,double
+tallinn,,Socio-demographic characteristics,Tallinn resident,0 = No; 1 = Yes,double
+haridus,,Socio-demographic characteristics,Higher education,0 = No; 1 = Yes,double
+coping,,Socio-demographic characteristics,Economic coping,1-5; category meanings to be confirmed,double
