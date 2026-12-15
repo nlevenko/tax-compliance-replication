@@ -27,14 +27,15 @@ The original survey reports are available on the [EMTA website](https://www.emta
 
 The analysis uses R 4.4.2. Package versions are recorded in `renv.lock`.
 
-Download or clone the repository and open `Replication.Rproj` in RStudio,
-or set the working directory to the project root. Run:
+Download or clone the repository and open Replication.Rproj in RStudio. Run the following command in the R console:
 
 ```r
 renv::restore()
 ```
 
-Restart R and run:
+If prompted to activate the project, select option 1. If R restarts, run renv::restore() again. Confirm the installation of packages when prompted.
+
+Once the installation is complete, restart R and run:
 
 ```r
 source("00_RUN_ALL.R")
